@@ -1,4 +1,5 @@
 import { useState, useCallback } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import HomePage    from './pages/HomePage';
 import ExamPage    from './pages/ExamPage';
 import ResultsPage from './pages/ResultsPage';
@@ -120,6 +121,7 @@ export default function App() {
       {screen === 'history' && (
         <HistoryPage onGoHome={() => setScreen('home')} />
       )}
+      <Analytics />
     </>
   );
 }
